@@ -1,0 +1,1 @@
+/workspaces/projeto-MegaStore/megastore-search/target/debug/megastore-search: /workspaces/projeto-MegaStore/megastore-search/src/busca.rs /workspaces/projeto-MegaStore/megastore-search/src/main.rs /workspaces/projeto-MegaStore/megastore-search/src/produto.rs
